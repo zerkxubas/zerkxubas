@@ -4,7 +4,7 @@
 </p>
 
 <h1 align="center">Hi 👋, I'm Subash Sharma</h1>
-<h3 align="center">A passionate Software developer.</h3>
+<h3 align="center">A passionate Software Engineer</h3>
 
 <p align="left"> <a href="https://zerkbro.com" target="blank"><img src="https://img.shields.io/badge/Website-ZerkBro.com-blue?style=for-the-badge&logo=www" alt="Website" /></a> </p>
 
@@ -27,28 +27,34 @@
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://linkedin.com/in/zerkxubas" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="zerkxubas" height="30" width="40" /></a>
+<a href="https://linkedin.com/in/imsubash" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="zerkxubas" height="30" width="40" /></a>
 <a href="https://twitter.com/zerkxubas" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="zerkxubas" height="30" width="40" /></a>
 <a href="https://github.com/zerkxubas" target="blank"><img align="center" src="https://github.githubassets.com/assets/GitHub-Mark-ea2971cee799.png" alt="zerkxubas" height="30" width="30" /></a>
 </p>
 
 <h3 align="left">Software Projects</h3>
-<h6 align="left">SAIDO RMS (Restaurant Management System)</h6>
-<a href="https://apps.microsoft.com/detail/9p6z47q1s9gl?referrer=appbadge&cid=saidorms&mode=direct">
+
+<h6 align="left">Book Rack (Modern eBooks Vault)</h6>
+<a href="https://apps.microsoft.com/detail/9pkkzbt6mscn?referrer=appbadge&cid=bookrack" target="_blank"  rel="noopener noreferrer">
+	<img src="https://get.microsoft.com/images/en-us%20dark.svg" width="200"/>
+</a>
+
+<h6 align="left">SAIDO RMS</h6>
+<a href="https://apps.microsoft.com/detail/9p6z47q1s9gl?referrer=appbadge&cid=saidorms" target="_blank" rel="noopener noreferrer">
 	<img src="https://get.microsoft.com/images/en-us%20dark.svg" width="200"/>
 </a>
 
 <h3 align="left">Game Projects</h3>
 <h6 align="left">Star Ball Game</h6>
 <p align="left">
-  <a href="https://apps.microsoft.com/detail/9pmj3j413d1s?referrer=appbadge&mode=direct">
+  <a href="https://apps.microsoft.com/detail/9pmj3j413d1s?referrer=appbadge" target="_blank" rel="noopener noreferrer">
 	  <img src="https://get.microsoft.com/images/en-us%20dark.svg" width="200"/>
   </a>
 </p>
 
 <h6 align="left">Tic Tac Toe</h6>
 <p align="left">
-  <a href="https://apps.microsoft.com/detail/9p4zxcgcjzj2?referrer=appbadge&mode=direct">
+  <a href="https://apps.microsoft.com/detail/9p4zxcgcjzj2?referrer=appbadge" target="_blank" rel="noopener noreferrer">
 	<img src="https://get.microsoft.com/images/en-us%20dark.svg" width="200"/>
   </a>
 </p>
