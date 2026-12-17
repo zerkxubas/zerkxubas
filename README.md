@@ -1,92 +1,125 @@
-<p align="center">
-  <img src="https://cdn.saido-international.com/zerkxubas/subash_circular_pp.png" alt="Subash Sharma" width="200"/>
-  
-</p>
+<div align="center">
+  <img src="https://cdn.saido-international.com/zerkxubas/subash_circular_pp.png" alt="Subash Sharma" width="140" />
 
-<h1 align="center">Hi 👋, I'm Subash Sharma</h1>
-<h3 align="center">A passionate Software Engineer</h3>
+  <h1>Subash Sharma</h1>
+  <p><strong>Software Engineer · Systems, Desktop &amp; Game Development with Rust</strong></p>
 
-<p align="left"> <a href="https://zerkbro.com" target="blank"><img src="https://img.shields.io/badge/Website-ZerkBro.com-blue?style=for-the-badge&logo=www" alt="Website" /></a> </p>
+  <p>
+    <a href="https://zerkbro.com" target="_blank" rel="noopener noreferrer">
+      <img src="https://img.shields.io/badge/Website-zerkbro.com-0F172A?style=for-the-badge" alt="Website" />
+    </a>
+    <a href="https://github.com/zerkxubas" target="_blank" rel="noopener noreferrer">
+      <img src="https://img.shields.io/badge/GitHub-zerkxubas-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    </a>
+    <a href="https://linkedin.com/in/imsubash" target="_blank" rel="noopener noreferrer">
+      <img src="https://img.shields.io/badge/LinkedIn-imsubash-0A66C2?style=for-the-badge" alt="LinkedIn" />
+    </a>
+    <a href="https://twitter.com/zerkxubas" target="_blank" rel="noopener noreferrer">
+      <img src="https://img.shields.io/badge/X-zerkxubas-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
+    </a>
+    <a href="https://open.spotify.com/playlist/2SQ8vOj1WuR0F6kKJrM9Vv?utm_source=generator" target="_blank" rel="noopener noreferrer">
+      <img src="https://img.shields.io/badge/Spotify-Playlist-1DB954?style=for-the-badge&logo=spotify&logoColor=white" alt="Spotify Playlist" />
+    </a>
+  </p>
 
-[![Spotify Playlist](https://img.shields.io/badge/Spotify%20Playlist-1DB954?style=for-the-badge&logo=spotify&logoColor=white)](https://open.spotify.com/playlist/2SQ8vOj1WuR0F6kKJrM9Vv?utm_source=generator)
+  <p>
+    <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=F74C00" alt="Rust" />
+    <img src="https://img.shields.io/badge/Tauri-24C8DB?style=for-the-badge&logo=tauri&logoColor=white" alt="Tauri" />
+    <img src="https://img.shields.io/badge/Actix--Web-111827?style=for-the-badge" alt="Actix-Web" />
+    <img src="https://img.shields.io/badge/Bevy-232326?style=for-the-badge" alt="Bevy" />
+  </p>
+</div>
 
-<p align="left"><a href="https://github.com/zerkxubas" target="blank"><img src="https://img.shields.io/badge/GitHub-ZerkXubas-black?style=for-the-badge&logo=github" alt="GitHub" /></a></p>
+---
 
-<p align="left"> <a href="https://twitter.com/zerkxubas" target="blank"><img src="https://img.shields.io/twitter/follow/zerkxubas?logo=x&style=for-the-badge" alt="Twitter"/></a> </p>
+### About Me
 
-- 🔭 I’m currently working on **Laravel, Rust Projects**
+- Building high-performance desktop apps, backend services, and games in **Rust** (**Tauri**, **Actix-Web**, **Bevy**).
+- Also shipping full-stack web applications and open-source packages with **Laravel**, **Livewire**, and **Filament** --> see my packages on [Packagist](https://packagist.org/packages/zerkxubas).
+- Always glad to chat about systems architecture, cross-platform desktop tooling, and backend engineering.
 
-- 💬 Ask me about **Laravel, Livewire, Filament, Rust, Actix-Web, Bevy**
+---
 
-- 📫 How to reach me **Ping Me**
+### Featured Project --> ANVIL Download Manager
 
-<h3 align="left">My Packages</h3>
-<p align="left">
-<a href="https://packagist.org/packages/zerkxubas" target="blank"><img align="center" src="https://github.com/user-attachments/assets/a55df336-926a-4a91-8691-91f32b9056fa" alt="zerkxubas-packagist" height="30" width="40"/></a>
-</p>
+| Component | Description | Get It |
+| :--- | :--- | :--- |
+| **ANVIL Download Manager**<br/>`Rust` · `Tauri` · `SQLite` | High-speed desktop download manager powered by the multi-chunk ASDE engine with pause/resume recovery, smart queues, and live chunk monitoring. | <img src="https://img.shields.io/badge/Microsoft%20Store-Coming%20Soon-E85D22?style=for-the-badge" alt="Coming Soon on Microsoft Store" /><br/> |
+| **ANVIL Integration Module**<br/>`Browser Extension` · `Native Messaging` | Companion browser extension that connects Edge directly to the ANVIL desktop app for seamless download handoff and media selection. | <a href="https://microsoftedge.microsoft.com/addons/detail/nakdogialkmlejaiepepgifjidcfomnj" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Microsoft%20Edge-Get%20Add--on-0078D7?style=for-the-badge" alt="Get ANVIL Integration Module from Microsoft Edge" /></a><br/><a href="https://microsoftedge.microsoft.com/addons/detail/nakdogialkmlejaiepepgifjidcfomnj" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/dynamic/json?label=Edge%20Add-on&prefix=v&query=%24.version&url=https%3A%2F%2Fmicrosoftedge.microsoft.com%2Faddons%2Fgetproductdetailsbycrxid%2Fnakdogialkmlejaiepepgifjidcfomnj&color=0078D7&style=flat-square" alt="Edge Add-on Version" /></a> <a href="https://microsoftedge.microsoft.com/addons/detail/nakdogialkmlejaiepepgifjidcfomnj" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/dynamic/json?label=Users&query=%24.activeInstallCount&url=https%3A%2F%2Fmicrosoftedge.microsoft.com%2Faddons%2Fgetproductdetailsbycrxid%2Fnakdogialkmlejaiepepgifjidcfomnj&color=00A4EF&style=flat-square" alt="Edge Add-on Users" /></a> |
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/imsubash" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="zerkxubas" height="30" width="40" /></a>
-<a href="https://twitter.com/zerkxubas" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="zerkxubas" height="30" width="40" /></a>
-<a href="https://github.com/zerkxubas" target="blank"><img align="center" src="https://github.githubassets.com/assets/GitHub-Mark-ea2971cee799.png" alt="zerkxubas" height="30" width="30" /></a>
-</p>
+---
 
-<h3 align="left">Software Projects</h3>
+### Shipped Apps &amp; Games
 
-<h6 align="left">Book Rack (Modern eBooks Vault)</h6>
-<a href="https://apps.microsoft.com/detail/9pkkzbt6mscn?referrer=appbadge&cid=bookrack" target="_blank"  rel="noopener noreferrer">
-	<img src="https://get.microsoft.com/images/en-us%20dark.svg" width="200"/>
-</a>
+#### Software
 
-<h6 align="left">SAIDO RMS</h6>
-<a href="https://apps.microsoft.com/detail/9p6z47q1s9gl?referrer=appbadge&cid=saidorms" target="_blank" rel="noopener noreferrer">
-	<img src="https://get.microsoft.com/images/en-us%20dark.svg" width="200"/>
-</a>
+| App | Overview | Microsoft Store |
+| :--- | :--- | :---: |
+| **Book Rack** | Modern eBooks vault for organizing and managing your digital reading library. | <a href="https://apps.microsoft.com/detail/9pkkzbt6mscn?referrer=appbadge&cid=bookrack" target="_blank" rel="noopener noreferrer"><img src="https://get.microsoft.com/images/en-us%20dark.svg" width="160" alt="Get Book Rack on Microsoft Store" /></a> |
+| **SAIDO RMS** | Restaurant management system built for smooth daily operations and billing workflows. | <a href="https://apps.microsoft.com/detail/9p6z47q1s9gl?referrer=appbadge&cid=saidorms" target="_blank" rel="noopener noreferrer"><img src="https://get.microsoft.com/images/en-us%20dark.svg" width="160" alt="Get SAIDO RMS on Microsoft Store" /></a> |
 
-<h3 align="left">Game Projects</h3>
-<h6 align="left">Star Ball Game</h6>
-<p align="left">
-  <a href="https://apps.microsoft.com/detail/9pmj3j413d1s?referrer=appbadge" target="_blank" rel="noopener noreferrer">
-	  <img src="https://get.microsoft.com/images/en-us%20dark.svg" width="200"/>
+#### Games
+
+| Game | Microsoft Store |
+| :--- | :---: |
+| **Star Ball Game** | <a href="https://apps.microsoft.com/detail/9pmj3j413d1s?referrer=appbadge" target="_blank" rel="noopener noreferrer"><img src="https://get.microsoft.com/images/en-us%20dark.svg" width="160" alt="Get Star Ball Game on Microsoft Store" /></a> |
+| **Tic Tac Toe** | <a href="https://apps.microsoft.com/detail/9p4zxcgcjzj2?referrer=appbadge" target="_blank" rel="noopener noreferrer"><img src="https://get.microsoft.com/images/en-us%20dark.svg" width="160" alt="Get Tic Tac Toe on Microsoft Store" /></a> |
+
+---
+
+### Tech Stack
+
+#### Core Focus --> Rust, Desktop &amp; Game Dev
+<p>
+  <a href="https://www.rust-lang.org" target="_blank" rel="noreferrer">
+    <img src="https://skillicons.dev/icons?i=rust,tauri,actix" alt="Rust, Tauri, Actix-Web" height="44" />
+  </a>
+  &nbsp;
+  <a href="https://bevyengine.org" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/Bevy_Engine-232326?style=for-the-badge" alt="Bevy" />
   </a>
 </p>
 
-<h6 align="left">Tic Tac Toe</h6>
-<p align="left">
-  <a href="https://apps.microsoft.com/detail/9p4zxcgcjzj2?referrer=appbadge" target="_blank" rel="noopener noreferrer">
-	<img src="https://get.microsoft.com/images/en-us%20dark.svg" width="200"/>
+#### Web &amp; Backend
+<p>
+  <a href="https://www.php.net" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="36" height="36" /></a>
+  <a href="https://laravel.com" target="_blank" rel="noreferrer"><img src="https://laravel.com/img/logomark.min.svg" alt="Laravel" width="36" height="36" /></a>
+  <a href="https://reactjs.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="React" width="36" height="36" /></a>
+  <a href="https://vuejs.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="Vue.js" width="36" height="36" /></a>
+  <a href="https://tailwindcss.com" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="36" height="36" /></a>
+  <a href="https://sass-lang.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="Sass" width="36" height="36" /></a>
+  <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="Bootstrap" width="36" height="36" /></a>
+</p>
+<p>
+  <img src="https://img.shields.io/badge/Livewire-FB70A9?style=flat-square" alt="Livewire" />
+  <img src="https://img.shields.io/badge/Filament-FDAE4B?style=flat-square" alt="Filament" />
+  <a href="https://packagist.org/packages/zerkxubas" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/Packagist-zerkxubas-F28D1A?style=flat-square" alt="Packagist" />
   </a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> 
-  <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a>
-  <a href="https://laravel.com" target="_blank" rel="noreferrer"> <img src="https://laravel.com/img/logomark.min.svg" alt="laravel" width="40" height="40"/> </a>
-  <a href="https://rust-lang.org" target="_blank" rel="noreferrer"> <img src="https://rust-lang.org/static/images/rust-logo-blk.svg" alt="rust" width="40" height="40"/> </a>
-  <a href="https://actix.rs" target="_blank" rel="noreferrer"> <img src="https://actix.rs/img/logo-icon.png" alt="actix-web" width="40" height="40"/> </a>
-  <a href="https://www.mysql.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a>
-  <a href="https://mariadb.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/mariadb/mariadb-icon.svg" alt="mariadb" width="40" height="40"/> </a>
-  <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a>
-  <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a>
-  <a href="https://www.sqlite.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a>
-  <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a>
-  <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a>
-  <a href="https://www.nginx.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/> </a>
-  <a href="https://www.linux.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> 
-  <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> 
-  <a href="https://tailwindcss.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> 
-  <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> 
-  <a href="https://vuejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a>
-  <a href="https://reactjs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a>
-  <a href="https://azure.microsoft.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/> </a>
-  <a href="https://www.docker.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> 
-  <a href="https://git-scm.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a>
+#### Data, Cloud &amp; DevOps
+<p>
+  <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="PostgreSQL" width="36" height="36" /></a>
+  <a href="https://www.mysql.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="MySQL" width="36" height="36" /></a>
+  <a href="https://mariadb.org" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/mariadb/mariadb-icon.svg" alt="MariaDB" width="36" height="36" /></a>
+  <a href="https://www.sqlite.org" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="36" height="36" /></a>
+  <a href="https://redis.io" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="Redis" width="36" height="36" /></a>
+  <a href="https://www.docker.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="Docker" width="36" height="36" /></a>
+  <a href="https://www.nginx.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="Nginx" width="36" height="36" /></a>
+  <a href="https://www.linux.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="36" height="36" /></a>
+  <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS" width="36" height="36" /></a>
+  <a href="https://azure.microsoft.com" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="36" height="36" /></a>
+  <a href="https://git-scm.com" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="36" height="36" /></a>
+  <a href="https://postman.com" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="36" height="36" /></a>
 </p>
 
-<h3 align="left">I'm Listening 🎧:</h3>
+---
 
-[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=7ky1lyo96ob5ehsu8eh1qowxb&cover_image=true&theme=default&show_offline=true&background_color=121212&interchange=false&bar_color=58be55&bar_color_cover=true)](https://spotify-github-profile.kittinanx.com/api/view?uid=7ky1lyo96ob5ehsu8eh1qowxb&redirect=true)
+### Support Me
 
-<h3 align="left">Support:</h3>
-<p><a href="https://www.buymeacoffee.com/zerkxubas"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="zerkxubas" /></a></p><br><br>
+<div align="center">
+  <a href="https://www.buymeacoffee.com/zerkxubas" target="_blank" rel="noopener noreferrer">
+    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="45" alt="Buy Me a Coffee" />
+  </a>
+</div>
