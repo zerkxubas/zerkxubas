@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://cdn.saido-international.com/zerkxubas/subash_circular_pp.png" alt="Subash Sharma" width="140" />
+  <img src="https://github.com/zerkxubas.png" alt="Subash Sharma" width="140" />
 
   <h1>Subash Sharma</h1>
   <p><strong>Software Engineer · Systems, Desktop &amp; Game Development with Rust</strong></p>
@@ -51,19 +51,19 @@
 
 ### Shipped Apps &amp; Games
 
+#### Games
+
+| Game | Overview | Microsoft Store |
+| :--- | :--- | :---: |
+| **Car Race Master**<br/>`Rust` · `Bevy` | 3D arcade racing game for Windows with 24 vehicles, lap circuits, crash physics, and online multiplayer for up to 10 players. | <a href="https://apps.microsoft.com/detail/9p82f8b4xzqj?referrer=appbadge&cid=carracemaster" target="_blank" rel="noopener noreferrer"><img src="https://get.microsoft.com/images/en-us%20dark.svg" width="160" alt="Get Car Race Master on Microsoft Store" /></a> |
+| **Star Ball Game** | Casual ball game for Windows. | <a href="https://apps.microsoft.com/detail/9pmj3j413d1s?referrer=appbadge" target="_blank" rel="noopener noreferrer"><img src="https://get.microsoft.com/images/en-us%20dark.svg" width="160" alt="Get Star Ball Game on Microsoft Store" /></a> |
+| **Tic Tac Toe** | The classic game for Windows. | <a href="https://apps.microsoft.com/detail/9p4zxcgcjzj2?referrer=appbadge" target="_blank" rel="noopener noreferrer"><img src="https://get.microsoft.com/images/en-us%20dark.svg" width="160" alt="Get Tic Tac Toe on Microsoft Store" /></a> |
+
 #### Software
 
 | App | Overview | Microsoft Store |
 | :--- | :--- | :---: |
 | **Book Rack** | Modern eBooks vault for organizing and managing your digital reading library. | <a href="https://apps.microsoft.com/detail/9pkkzbt6mscn?referrer=appbadge&cid=bookrack" target="_blank" rel="noopener noreferrer"><img src="https://get.microsoft.com/images/en-us%20dark.svg" width="160" alt="Get Book Rack on Microsoft Store" /></a> |
-| **SAIDO RMS** | Restaurant management system built for smooth daily operations and billing workflows. | <a href="https://apps.microsoft.com/detail/9p6z47q1s9gl?referrer=appbadge&cid=saidorms" target="_blank" rel="noopener noreferrer"><img src="https://get.microsoft.com/images/en-us%20dark.svg" width="160" alt="Get SAIDO RMS on Microsoft Store" /></a> |
-
-#### Games
-
-| Game | Microsoft Store |
-| :--- | :---: |
-| **Star Ball Game** | <a href="https://apps.microsoft.com/detail/9pmj3j413d1s?referrer=appbadge" target="_blank" rel="noopener noreferrer"><img src="https://get.microsoft.com/images/en-us%20dark.svg" width="160" alt="Get Star Ball Game on Microsoft Store" /></a> |
-| **Tic Tac Toe** | <a href="https://apps.microsoft.com/detail/9p4zxcgcjzj2?referrer=appbadge" target="_blank" rel="noopener noreferrer"><img src="https://get.microsoft.com/images/en-us%20dark.svg" width="160" alt="Get Tic Tac Toe on Microsoft Store" /></a> |
 
 ---
 
